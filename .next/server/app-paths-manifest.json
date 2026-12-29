@@ -1,0 +1,9 @@
+{
+  "/icon.svg/route": "app/icon.svg/route.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(auth)/signup/page": "app/(auth)/signup/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/performance/page": "app/dashboard/performance/page.js",
+  "/dashboard/settings/page": "app/dashboard/settings/page.js",
+  "/dashboard/conversations/page": "app/dashboard/conversations/page.js"
+}
